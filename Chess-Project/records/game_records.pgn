@@ -1,0 +1,50 @@
+[Event "Chess Game"]
+[Site "Local"]
+[Date "2026.12.24"]
+[Round "1"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+
+1. e4 e5 2. Bc4 Nc6 3. Qh5 Nf6 4. Qxf7# 1-0
+
+[Event "Chess Game"]
+[Site "Local"]
+[Date "2026.12.24"]
+[Round "1"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+
+1. e4 e5 2. Bc4 Nc6 3. Qh5 Nf6 4. Qxf7# 1-0
+
+[Event "Chess Game"]
+[Site "Local"]
+[Date "2026.12.24"]
+[Round "1"]
+[White "dfg"]
+[Black "dfg"]
+[Result "0-1"]
+
+1. g4 e5 2. g5 Bc5 3. g6 Qh4 4. gxf7+ Ke7 5. fxg8=Q Qxf2# 0-1
+
+[Event "Chess Game"]
+[Site "Local"]
+[Date "2026.12.24"]
+[Round "1"]
+[White "dfg"]
+[Black "hfsf"]
+[Result "1/2-1/2"]
+
+1/2-1/2
+
+[Event "Chess Game"]
+[Site "Local"]
+[Date "2026.12.24"]
+[Round "1"]
+[White "fdhgdh"]
+[Black "gbdgf"]
+[Result "1/2-1/2"]
+
+1. e3 a5 2. Qh5 Ra6 3. Qxa5 h5 4. Qxc7 Rh6 5. h4 f6 6. Qxd7+ Kf7 7. Qxb7 Qd3 8. Qxb8 Qh7 9. Qxc8 Kg6 10. Qe6 1/2-1/2
+
